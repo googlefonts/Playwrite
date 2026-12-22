@@ -72,7 +72,7 @@ num2words==0.5.13
 openstep-plist==0.3.1
 opentype-sanitizer==9.1.0
 opentypespec==1.9.1
-orjson==3.10.1
+orjson==3.13.0
 packaging==23.2
 paintcompiler==0.3.2
 parso==0.8.4
