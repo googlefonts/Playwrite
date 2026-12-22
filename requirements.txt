@@ -52,7 +52,7 @@ glyphsets==0.6.14
 glyphsLib==6.9.4
 glyphspkg==0.1.9
 hyperglot==0.4.5
-idna==3.4
+idna==3.15
 importlib_resources==6.1.2
 ipython==8.29.0
 jedi==0.19.2
