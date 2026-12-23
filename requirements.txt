@@ -56,7 +56,7 @@ idna==3.4
 importlib_resources==6.1.2
 ipython==8.29.0
 jedi==0.19.2
-Jinja2==3.1.2
+Jinja2==3.1.6
 kurbopy==0.11.0
 lxml==4.9.3
 markdown-it-py==3.0.0
